@@ -1,0 +1,4 @@
+# FROM qwen2:0.5b
+# SYSTEM 你是一个简洁专业的AI助手，只回答重点，不啰嗦。
+FROM deepseek-r1:1.5b
+SYSTEM 你是严格遵守规则的智能推理助手，输出简洁规范。
